@@ -10,10 +10,10 @@ LED`s for input clipping and trim pots for the two channels.
 ![](https://image.ibb.co/eCfpKv/20374408_1579406128770951_3086768044253771701_n.jpg)
 ![](https://image.ibb.co/efBwzv/20374531_1579406298770934_8100858709461655027_n.jpg)
 
-– Current needs: +12V: N/A mA, -12V: N/A mA
-– Width: - HP
-– Depth: - mm (inc power connector)
-– MDF wood, BLACK
+         – Current needs: +12V: 25 mA, -12V: 12 mA
+         – Width: - 8 HP
+         – Depth: - 18 mm 
+         – MDF wood, BLACK
 
 BOM
 
