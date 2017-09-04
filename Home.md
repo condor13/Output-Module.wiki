@@ -7,8 +7,8 @@ LED`s for input clipping and trim pots for the two channels.
 - 1 headphone stereo jack with some HP filter (see in schematic)
 - 1 volume stereo volume pot for headphones :)
 
-![](https://image.ibb.co/eCfpKv/20374408_1579406128770951_3086768044253771701_n.jpg)
-![](https://image.ibb.co/efBwzv/20374531_1579406298770934_8100858709461655027_n.jpg)
+![](https://raw.githubusercontent.com/condor13/Output-Module/master/PCB-OUTPUT%20MODULE/GRB.png_Combined_Top.png)
+![](https://raw.githubusercontent.com/condor13/Output-Module/master/PCB-OUTPUT%20MODULE/GRB.png_Combined_Bottom.png)
 
          – Current needs: +12V: 25 mA, -12V: 12 mA
          – Width: - 8 HP
